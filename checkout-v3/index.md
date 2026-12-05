@@ -123,7 +123,7 @@ more." %}
 [mobilepay]: /checkout-v3/mobilepay-presentation
 [payex-logo]: /assets/img/payex.svg
 [pbb]: /checkout-v3/pay-by-bank-presentation
-[pbb]: /assets/img/icon-pay-by-bank-simple.svg
+[pbb-logo]: /assets/img/icon-pay-by-bank-simple.svg
 [vipps-logo]: /assets/img/icon-vipps-simple.svg
 [swish-logo]: /assets/img/icon-swish-simple.svg
 [trustly-logo]: /assets/img/icon-trustly-new.svg
