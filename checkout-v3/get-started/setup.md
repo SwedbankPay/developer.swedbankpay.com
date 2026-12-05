@@ -35,13 +35,12 @@ with Swedbank Pay is required. Please contact Swedbank Pay Sales at
 
 ## Step 1: Sign Up For A Test Account
 
-{% include alert.html type="informative" icon="info" body="
 **Baltic merchants:** For test accounts and integration support in
 [Estonia](mailto:support-ee@paywerk.co), [Latvia](mailto:support-lv@paywerk.co)
 or [Lithuania](mailto:support-lt@paywerk.co), please contact your local Baltic
-support team." %}
+support team.
 
-Your test account request should be sent to:
+**Nordic merchants:** Your test account request should be sent to
 [testaccount@swedbankpay.se](mailto:testaccount@swedbankpay.se). In order to
 create an account, we need some specific information from you.
 

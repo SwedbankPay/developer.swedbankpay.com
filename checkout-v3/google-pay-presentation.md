@@ -75,6 +75,10 @@ payment is generated from Swedbank Pay, and Google Pay needs to recognize that
 as the authorized origin of the request. If you are using the **Seamless**
 implementation, enter your own domain url, as this will be the origin.
 
+{% include alert.html type="informative" icon="info" header="Baltic Merchants"
+body="Register **swedbank-checkout.swedbankpay.com** instead of
+**ecom.payex.com**." %}
+
 Your **Merchant ID** will only work in production environment once Google
 complete their review and approve your submitted integration. Unless you have
 provided us with your **Merchant ID** as part of signing your agreement with
