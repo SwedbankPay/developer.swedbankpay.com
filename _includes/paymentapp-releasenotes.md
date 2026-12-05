@@ -1,4 +1,63 @@
 
+## 20 November 2026
+
+### Pax Release 1.3.0.23
+
+PAX-4692 Card ranges can now be configured with a max transaction amount for offering interest free installments,
+similarly to minimum amounts.
+
+PAX-4691 Standalone now supports amounts below 1 on enter amount screen
+
+PAX-4687 Removed special tipping/gratuity rules for Norwegian terminals. Tip is now identical for all countries - where
+the limits are set in the TMS. (Up to 100% of the sale-amount)
+
+PAX-4683 Improve offline handling in various bad network conditions.
+
+PAX-4682 Improve response codes used on receipts when offline (Y1 vs Y3, Z1 vs Z3)
+
+PAX-4680 Support for UN M49 code: 280
+
+PAX-4679 Fixed an issue where a transaction could be declined online after offline pin tries has been used up on the card.
+
+PAX-4678 Fixed an issue where a transaction could not be reversed when the terminal is offline
+
+PAX-4677 Implemented new functionality for A920 Pro Premiums second screen. In Idle the second screen now supports:
+
+-   Idle Merchant logo if available. Both static image and full screen lottie animation is supported.
+-   Using custom background color. The Swedbank pay footer will now be visible on second screen under the
+transaction. On enter pin screen the screen will now show "Enter pin" text on screen.
+
+PAX-4675 Fixed an issue where response code Z1 could be printed on the receipt instead of Z3 in case of no answer from
+host.
+
+PAX-4672 Improve validation of TransactionID used in Payment / CardAcquisition Requests in nexo-retailer
+
+PAX-4669 Allow apm purchase for transactions with tip amount
+
+PAX-4667 Fix receipt(s) when the card declines in 2nd GAC
+
+PAX-4663 No-CVM is now always supported under the CVM-limit for paypass processed contactless transactions
+
+PAX-4662 App selection on screen text will now show "Visa/Mastercard" as preferred app instead of "Visa" or
+"Mastercard"
+
+PAX-4646 The new parameter "theme" is now included as part of Intent Device info response message to External
+applications.
+
+PAX-4638 Add support for BankAxept Backup Solution on Mobile CTLS wallets
+
+PAX-4449 The text on screen when doing a refund has been updated from "Present card" to "Refund with card"
+
+PAX-4436 Fixed an issue where a transaction could be directly cancelled in case of a missing EMV Tag
+
+PAX-4387 Upgraded EMV kernels and Contactless kernels
+
+PAX-4209 Admin/manager menus and submenus will now time out after 30 seconds of inactivity(it is still recommended
+to exit manually from these)
+
+PAX-3653 If the terminal tries to send a reversal at the same time as a transaction, the terminal may now wait 5 seconds
+during the transaction to avoid a race condition
+
 ## 01 October 2026
 
 ### Pax Release 1.3.0.22
@@ -261,9 +320,9 @@ PAX-3838 A default APN will now be automatically created on terminals with a 'Sw
 installed.
 Requires:
 
-*   Mobile Network Enabled
-*   No APN previously configured
-*   ICCID of SIM-Card recognized
+-   Mobile Network Enabled
+-   No APN previously configured
+-   ICCID of SIM-Card recognized
 
 ## 11 March 2025
 

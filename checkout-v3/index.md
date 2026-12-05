@@ -62,8 +62,9 @@ This implementation is available in Danish `da-DK`, English `en-US`, Estonian
 `et-EE`, Finnish `fi-FI`, French `fr-FR`, German `de-DE`, Latvian `lv-LV`,
 Lithuanian `lt-LT`, Norwegian `nb-NO`, Polish `pl-PL`, Russian `ru-RU`, Spanish
 `es-ES` and Swedish `sv-SE`. You can choose the contents of your payment UI from
-the following payment methods, somewhat depending on which countries you are
-operating.
+the following payment methods, depending on which countries you are operating
+in – the Nordic countries (Denmark, Finland, Norway and Sweden) or the Baltic
+countries (Estonia, Latvia and Lithuania).
 
 #### Browser and Operating System Limitations
 
@@ -104,6 +105,7 @@ more." %}
 | ![PayEx][payex-logo]             | Installment Account              | {% flag se %} {% flag no %}  |
 | ![PayEx][payex-logo]             | Invoice                          | {% flag se %} {% flag no %}  |
 | ![PayEx][payex-logo]             | Monthly Payments                 | {% flag se %}                |
+| ![Pay by Bank][pbb-logo]         | [Pay by Bank][pbb]               | {% flag ee %} {% flag lv %} {% flag lt %} |
 | ![Swish][swish-logo]             | [Swish][swish]                   | {% flag se %}                |
 | ![Trustly][trustly-logo]         | [Trustly][trustly]               | {% flag se %} {% flag fi %}  |
 | ![Vipps][vipps-logo]             | [Vipps][vipps]                   | {% flag no %}                |
@@ -120,6 +122,8 @@ more." %}
 [mobilepay-logo]: /assets/img/icon-mobilepay-simple.svg
 [mobilepay]: /checkout-v3/mobilepay-presentation
 [payex-logo]: /assets/img/payex.svg
+[pbb]: /checkout-v3/pay-by-bank-presentation
+[pbb]: /assets/img/icon-pay-by-bank-simple.svg
 [vipps-logo]: /assets/img/icon-vipps-simple.svg
 [swish-logo]: /assets/img/icon-swish-simple.svg
 [trustly-logo]: /assets/img/icon-trustly-new.svg

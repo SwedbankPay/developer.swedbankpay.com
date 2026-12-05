@@ -15,8 +15,6 @@ Updated [Request Delivery Information][[request-delivery-information]] with new
 wallets, and miscellaneous maintenance.
 
 
-## 27 October 2026
-
 ### Documentation v5.3.23
 
 Updated the [Payer Aware Payment Menu][payer-aware-payment-menu] with new token
@@ -62,7 +60,7 @@ We have also introduced a field to indicate if a stored card is enrolled into
 merchants to see if an enrollment was successful.
 
 A section about [asynchronous reversals][async-rev], which is used by the Baltic
-payment method Banklink, has been included.
+payment method Pay by Bank (Banklink), has been included.
 
 An initiatedBy field has been added to the [History][history] resource.
 

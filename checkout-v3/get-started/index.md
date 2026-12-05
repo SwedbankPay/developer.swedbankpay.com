@@ -83,6 +83,9 @@ account that details can be changed by the issuer if the card is enrolled for
 
 If you are unsure if the contract is ready, you can check the status with our
 setup team by [sending them an e-mail with your organization number included][e-mail].
+Merchants in Estonia, Latvia or Lithuania can contact their local Baltic team in
+[Estonia](mailto:support-ee@paywerk.co), [Latvia](mailto:support-lv@paywerk.co)
+or [Lithuania](mailto:support-lt@paywerk.co).
 
 #### Test in production
 
