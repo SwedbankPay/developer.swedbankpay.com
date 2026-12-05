@@ -141,7 +141,7 @@ The base URLs of the API Platform are:
 | :--------------------------------------------------- | :-------------------------------------- | :--------------------------- |
 | [**Test**]({{ page.api_url }})                       | Nordic (Denmark, Finland, Norway, Sweden) | `{{ page.api_url }}/`        |
 | [**Production**]({{ api_url_prod }})                 | Nordic (Denmark, Finland, Norway, Sweden) | `{{ api_url_prod }}`         |
-| [**Test**]({{ page.api_url_baltic }})                | Baltic (Estonia, Latvia, Lithuania)     | `{{ page.api_url_baltic }}/` |
+| [**Test**]({{ page.api_url_baltic }})                | Baltic (Estonia, Latvia, Lithuania)     | `api.externalintegration.swedbankpay.com` |
 | [**Production**]({{ api_url_prod_baltic }})          | Baltic (Estonia, Latvia, Lithuania)     | `{{ api_url_prod_baltic }}`  |
 
 The code examples on this site use the Nordic hosts. If your agreement is in

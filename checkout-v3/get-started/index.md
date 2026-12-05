@@ -83,9 +83,8 @@ account that details can be changed by the issuer if the card is enrolled for
 
 If you are unsure if the contract is ready, you can check the status with our
 setup team by [sending them an e-mail with your organization number included][e-mail].
-Merchants in Estonia, Latvia or Lithuania can contact their local Baltic team in
-[Estonia](mailto:support-ee@paywerk.co), [Latvia](mailto:support-lv@paywerk.co)
-or [Lithuania](mailto:support-lt@paywerk.co).
+Merchants in Estonia, Latvia or Lithuania can contact their local Baltic team
+in [Estonia][estonia], [Latvia][latvia] or [Lithuania][lithuania].
 
 #### Test in production
 
@@ -108,7 +107,10 @@ when we get there.
 [basic-implementation]: /assets/img/checkout/devp-get-started.png
 [delete-token]: /checkout-v3/features/optional/token-handling
 [e-mail]: mailto:support.psp@swedbankpay.se
+[estonia]: mailto:support-ee@paywerk.co
 [https]: /checkout-v3/get-started/fundamental-principles#connection-and-protocol
+[latvia]: mailto:support-lv@paywerk.co
+[lithuania]: mailto:support-lt@paywerk.co
 [migrate]: /checkout-v3/migrate
 [modules-sdks]: /checkout-v3/modules-sdks/
 [nwt]: /checkout-v3/features/customize-payments/network-tokenization/
