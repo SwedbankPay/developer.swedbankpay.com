@@ -26,7 +26,7 @@ being made from the client with TLS 1.0 or even SSL, which are all insecure and
 deprecated. If such is the case, ensure that you are able to connect over a
 TLS 1.2 connection by reading information regarding your programming languages
 and environments ([Java][java-tls]{:target="_blank"},
-[PHP Curl][php-curl-tls]{:target="_blank"}, [PHP Zend][php-zend-tls],{:target="_blank"}
+[PHP Curl][php-curl-tls]{:target="_blank"}, [PHP Zend][php-zend-tls]{:target="_blank"},
 [Ruby][ruby-tls]{:target="_blank"}, [Python][python-tls]{:target="_blank"},
 [Node.js Request][node-tls]{:target="_blank"}).
 

@@ -31,6 +31,10 @@ card_list:
 {: .text-right}
 [*Link to older versions*][old-implementations]
 
+{% include alert-baltic-domain.md %}
+
+{% include alert-new-payment-order.md %}
+
 {% include tabs.html tab_list=page.tab_list default_tab_index=1 %}
 
 [old-implementations]: /old-implementations/
