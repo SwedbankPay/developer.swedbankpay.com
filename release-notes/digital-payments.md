@@ -11,9 +11,8 @@ has_release_notes: true
 
 ### Documentation v5.3.24
 
-Updated [Request Delivery Information][[request-delivery-information]] with new
+Updated [Request Delivery Information][request-delivery-information] with new
 wallets, and miscellaneous maintenance.
-
 
 ### Documentation v5.3.23
 
