@@ -474,14 +474,6 @@ always here to assist if needed.
 {% include accordion-table.html content=acc-13 header_text='What happens if an issue occurs during the migration to Microsoft Azure?' header_expand_css='font-weight-normal' %}
 {% capture acc-14 %}
 {: .p .pl-3 .pr-3  }
-Yes, you will have the opportunity to test our e-commerce platform in a
-Microsoft Azure-based test environment before the migration. We will contact you
-with more details on how and when you can perform the tests, including any
-necessary adjustments for your specific solution.
-{% endcapture %}
-{% include accordion-table.html content=acc-14 header_text='Can I test our e-commerce platform in the Microsoft Azure environment?' header_expand_css='font-weight-normal' %}
-{% capture acc-15 %}
-{: .p .pl-3 .pr-3  }
 We are here to answer your questions. Where you should direct your inquiries
 depends on how you are connected to our e-commerce platform:
 
@@ -519,7 +511,7 @@ For technical questions:
 **Latvia:** support-lv@paywerk.co
 **Lithuania:** support-lt@paywerk.co
 {% endcapture %}
-{% include accordion-table.html content=acc-15 header_text='Where do I turn if have further questions or need support?' header_expand_css='font-weight-normal' %}
+{% include accordion-table.html content=acc-14 header_text='Where do I turn if have further questions or need support?' header_expand_css='font-weight-normal' %}
 
 [iso-3166]: https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
 [iso-4217]: https://en.wikipedia.org/wiki/ISO_4217
