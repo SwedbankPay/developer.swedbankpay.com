@@ -26,7 +26,7 @@ being made from the client with TLS 1.0 or even SSL, which are all insecure and
 deprecated. If such is the case, ensure that you are able to connect over a
 TLS 1.2 connection by reading information regarding your programming languages
 and environments ([Java][java-tls]{:target="_blank"},
-[PHP Curl][php-curl-tls]{:target="_blank"}, [PHP Zend][php-zend-tls],{:target="_blank"}
+[PHP Curl][php-curl-tls]{:target="_blank"}, [PHP Zend][php-zend-tls]{:target="_blank"},
 [Ruby][ruby-tls]{:target="_blank"}, [Python][python-tls]{:target="_blank"},
 [Node.js Request][node-tls]{:target="_blank"}).
 
@@ -133,13 +133,21 @@ Forwarded: for=82.115.151.177; host=example.com; proto=https{% endcapture %}
 The base URLs of the API Platform are:
 
 {% assign api_url_prod = 'https://api.payex.com/' %}
+{% assign api_url_prod_baltic = 'https://api.swedbankpay.com/' %}
 
 {:.table .table-striped}
 
-| Environment                          | Base URL              |
-| :----------------------------------- | :---------------------|
-| [**Test**]({{ page.api_url }})       | `{{ page.api_url }}/` |
-| [**Production**]({{ api_url_prod }}) | `{{ api_url_prod }}`  |
+| Environment                                          | Market                                  | Base URL                     |
+| :--------------------------------------------------- | :-------------------------------------- | :--------------------------- |
+| [**Test**]({{ page.api_url }})                       | Nordic (Denmark, Finland, Norway, Sweden) | `{{ page.api_url }}/`        |
+| [**Production**]({{ api_url_prod }})                 | Nordic (Denmark, Finland, Norway, Sweden) | `{{ api_url_prod }}`         |
+| [**Test**]({{ page.api_url_baltic }})                | Baltic (Estonia, Latvia, Lithuania)     | `https://api.externalintegration.swedbankpay.com` |
+| [**Production**]({{ api_url_prod_baltic }})          | Baltic (Estonia, Latvia, Lithuania)     | `{{ api_url_prod_baltic }}`  |
+
+The code examples on this site use the Nordic hosts. If your agreement is in
+Estonia, Latvia or Lithuania, use the Baltic hosts instead. The payment UI URLs
+are returned in the `operations` of each response, so always follow the `href`
+values you receive rather than building URLs yourself.
 
 An important part of REST is its use of **hypermedia**. Instead of having to
 perform complex state management and hard coding URLs and the availability of
@@ -493,6 +501,15 @@ Technical Account Manager (TAM).
 For technical questions:
 **Phone:** +46 8 411 10 80
 **Email:** support.psp@swedbankpay.se
+
+*   **Are you a merchant in Estonia, Latvia or Lithuania?**
+Reach out to your local Baltic support team.
+
+{: .p .pl-3 .pr-3  }
+For technical questions:
+**Estonia:** support-ee@paywerk.co
+**Latvia:** support-lv@paywerk.co
+**Lithuania:** support-lt@paywerk.co
 {% endcapture %}
 {% include accordion-table.html content=acc-14 header_text='Where do I turn if have further questions or need support?' header_expand_css='font-weight-normal' %}
 

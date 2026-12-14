@@ -19,10 +19,11 @@ The transaction will now have status `Reversed` instead of `Paid`.
 
 ### Asynchronous Reversals
 
-Banklink (currently available in the Baltics only) processes reversals
-asynchronously. In this instances, the `PaymentOrder` may return `202 Accepted`
-instead of the usual `200 OK`, but with the standard `PaymentOrder` response
-body. The initialized reversal transaction is not visible in the response.
+[Pay by bank (Banklink)](/checkout-v3/pay-by-bank-presentation) (currently
+available in the Baltics only) processes reversals asynchronously. In this
+instances, the `PaymentOrder` may return `202 Accepted` instead of the usual
+`200 OK`, but with the standard `PaymentOrder` response body. The initialized
+reversal transaction is not visible in the response.
 
 Once the reversal is completed, whether successful or failed, the merchant
 receives a payee callback. The merchant should then `GET` the payment order to

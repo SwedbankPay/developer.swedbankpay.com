@@ -88,6 +88,11 @@ assistance in the setup process.
 No actions are necessary for Redirect integrations as it is on Swedbank Pay's
 domain, making it our responsibility that the domain file is present and active.
 
+{% include alert.html type="informative" icon="info" header="Baltic merchants"
+body="Use the
+[Baltic domain file](https://www.swedbankpay.com/siteassets/support/apple-developer-merchantid-domain-association.zip)
+instead, unzip it and follow the rest of the steps below." %}
+
 {% capture downloadDomainFile %}
 {: .p .pl-3 .pr-3  }
 You need a copy of our domain file.
@@ -170,6 +175,13 @@ download) in English, and e-mail it to **agreement@swedbankpay.com** together
 with **Name**, **Organizational** and **Customer number**. Your acceptance is
 needed before we can activate Apple Pay for you.
 
+**Merchants in Estonia, Latvia or Lithuania** don't need to sign anything
+separately. By starting to use Apple Pay, you accept the Apple Pay Platform Web
+Merchant Terms and Conditions as part of the Swedbank terms and conditions for
+your agreement, point 20.3.2 (Specific provisions relating to the use of wallet
+solutions or digital payment solutions). You can find the terms on
+[swedbank.ee][apple-pay-tc-baltic]{:target="_blank"}.
+
 ## Supported Devices
 
 Apple Pay is available on Apple devices like iPads, iPhones, Apple Watches,
@@ -185,6 +197,7 @@ The easiest way to keep up with currently supported devices is by
 {% include iterator.html prev_href="/checkout-v3/"
                          prev_title="Back to Introduction" %}
 
+[apple-pay-tc-baltic]: https://www.swedbank.ee/business/useful/important/legislation
 [apple-pay-sup-agreement]: /assets/documents/supplementary-agreement-ecommerce.docx
 [apple-pay-tc-sign-sweden]: https://signup.swedbankpay.com/se/applepay
 [apple-pay-tc-sign-norway]: https://signup.swedbankpay.com/no/applepay

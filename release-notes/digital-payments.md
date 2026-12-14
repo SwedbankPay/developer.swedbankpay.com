@@ -7,15 +7,18 @@ menu_order: 2
 has_release_notes: true
 ---
 
+## 14 December 2026
+
+### Documentation v5.3.24
+
+Added information for Baltic merchants in various places where it is necessary.
+
 ## 20 November 2026
 
 ### Documentation v5.3.24
 
-Updated [Request Delivery Information][[request-delivery-information]] with new
+Updated [Request Delivery Information][request-delivery-information] with new
 wallets, and miscellaneous maintenance.
-
-
-## 27 October 2026
 
 ### Documentation v5.3.23
 
@@ -62,7 +65,7 @@ We have also introduced a field to indicate if a stored card is enrolled into
 merchants to see if an enrollment was successful.
 
 A section about [asynchronous reversals][async-rev], which is used by the Baltic
-payment method Banklink, has been included.
+payment method Pay by Bank (Banklink), has been included.
 
 An initiatedBy field has been added to the [History][history] resource.
 
