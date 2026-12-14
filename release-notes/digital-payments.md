@@ -7,6 +7,12 @@ menu_order: 2
 has_release_notes: true
 ---
 
+## 14 December 2026
+
+### Documentation v5.3.24
+
+Added information for Baltic merchants in various places where it is necessary.
+
 ## 20 November 2026
 
 ### Documentation v5.3.24
