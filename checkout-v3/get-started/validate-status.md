@@ -9,8 +9,6 @@ menu_order: 6
 
 {% include alert-baltic-domain.md %}
 
-{% include alert-new-payment-order.md %}
-
 After the payer has completed their payment and returned to the `CompleteUrl`,
 you need to validate that the payment has the status `Paid` so you are able to
 capture funds.
